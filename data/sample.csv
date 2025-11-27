@@ -1,0 +1,12 @@
+name.firstName,name.lastName,age,address.line1,address.city,address.zipCode,email,phone
+John,Doe,25,"123 Main St",New York,10001,john.doe@example.com,555-0101
+Jane,Smith,35,"456 Oak Ave, Apt 2B",Los Angeles,90001,jane.smith@example.com,555-0102
+Bob,Johnson,45,"789 Pine Rd",Chicago,60601,bob.j@example.com,555-0103
+Alice,Williams,55,"321 Elm St",Houston,77001,alice.w@example.com,555-0104
+Charlie,Brown,15,"654 Maple Dr",Phoenix,85001,charlie@example.com,555-0105
+Diana,Prince,28,"987 Cedar Ln",Philadelphia,19101,diana@example.com,555-0106
+Edward,King,65,"147 Birch Way",San Antonio,78201,edward@example.com,555-0107
+Fiona,Queen,42,"258 Spruce St",San Diego,92101,fiona@example.com,555-0108
+George,Knight,19,"369 Willow Ave",Dallas,75201,george@example.com,555-0109
+Helen,Princess,38,"741 Ash Blvd",San Jose,95101,helen@example.com,555-0110
+
